@@ -1,0 +1,36 @@
+@charset "UTF-8";
+
+body {
+    background-color: rgb(197, 235, 160);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+   color: rgb(58, 109, 7);
+}
+
+h1#principal {
+    text-align: center;
+    background-color: chartreuse;
+    color: white;
+}
+
+h2 {
+   color: rgb(121, 17, 17);
+}
+
+.basico {
+    color: rgb(216, 25, 130);
+}
+
+.intermediario {
+     color: yellow;
+}
+
+.avançado {
+    color: rgb(6, 90, 185);
+}
+
+.destaque {
+    background-color: gray;
+}

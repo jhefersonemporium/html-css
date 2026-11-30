@@ -1,0 +1,88 @@
+@charset "UTF-8";
+
+  header {
+   background-color: rgb(108, 184, 32);
+   text-align: center;
+   padding: 30px 10px;
+  
+}
+  
+
+header  h1 {
+    text-align: center;
+    font-size: 3em;
+    color: white; }
+    
+
+ header > p {
+    text-align: center;
+    color: white;
+    
+ }
+
+ nav {
+    background-color: #063d1e;
+    padding: 10px;
+ }
+
+ nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+ }
+
+ nav a:hover {
+    background-color: #2fa866;
+    border-radius: 5px;
+    font-weight: bold;
+ }
+
+    main {
+        min-width: 300px;
+        max-width: 1000px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    main h2 {
+        color: #063d1e;
+        font-size: 1.8em;
+    }
+
+    main h3 {
+        color: #1a5c37;
+        font-size: 1.3em;
+    }
+
+    main p {
+        text-align: justify;
+        margin: 15px 0;
+        line-height: 2em;
+        text-indent: 30px;
+    }
+
+    main img {
+        width: 100%;
+    }
+
+    main iframe  {
+        width: 100%;
+        height: 400px;}
+
+        aside {
+           background-color: #c5ebd6; 
+           padding 10px
+        }
+
+        aside > h3 {
+           background-color: #063d1e;
+
+           color: white;
+        }
+
+        aside > ul {
+            list-style-position: inside;
+            columns: 2;
+        }
+
+       
