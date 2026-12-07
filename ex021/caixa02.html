@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grouping tags</title>
+    
+    <style>
+        body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: dimgrey;
+        margin: 0px;
+        }
+        
+        header {
+        
+        background-color: white;
+        padding: 10px;
+        margin: 10px;
+        }
+        
+        nav {
+        background-color: rgb(114, 114, 114);
+        padding: 3px;
+        box-shadow: 2px 2px 4px 1px black;
+        
+        }
+        
+        nav > a {
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        margin-right: 30px;
+        }
+        
+        nav > a:hover {
+        text-decoration: underline;
+        
+        
+        }
+        
+        main {
+        background-color: white;
+        padding: 10px;
+        margin: 10px;
+        font-weight: bold;
+        border-radius:10px 0px;
+        box-shadow: 4px 4px 0px 0px  black;
+        
+        }
+        
+        article{
+        background-color: lightgray;
+         padding: 5px;
+        }
+        
+        article > aside {
+        background-color: rgb(146, 145, 145);
+           
+        }
+        
+        footer {
+        background-color: rgb(20, 20, 20);
+        color: white;
+        text-align: center;
+        padding: 4px;
+        margin: 0px;
+        }
+        
+        footer > p {
+        margin: 0px;
+        }
+
+        div#bola {
+            height: 100px;
+            width: 100px;
+            margin: 10px;
+            background-color: white;
+            border-radius: 50px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <header>
+         <h1>meu site</h1>
+         <nav>
+           <a href="#">link</a>
+           <a href="#">link</a>
+           <a href="#">link</a>
+           <a href="#">link</a>
+           <a href="#">link</a>
+           
+         </nav>
+    </header>
+    <main>
+       <section id="assuntos">
+           <p>esportes politca  tecnologia</p>
+       </section>
+       <section id="noticias">
+        <article>
+            <h2>noticias sobre o brasil</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Similique dolor iusto nam porro! Nihil aspernatur fugit excepturi molestias modi voluptatem alias ea laudantium odit eius aliquam quis tenetur, porro aperiam?</p>
+            <aside>
+                <p>artigo escrito por jheferson alyson</p>
+            </aside>
+
+        </article>
+        <article></article>
+
+       </section>
+    </main>
+    <footer>
+          <p>desenvolvido pelo cursoemvideo</p>
+    </footer>
+    <div id="bola"></div>
+</body>
+</html>
